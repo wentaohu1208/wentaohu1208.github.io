@@ -3,7 +3,7 @@ title:          "Selftok: Discrete Visual Tokens of Autoregression, by Diffusion
 date:           2025-09-18 00:01:00 +0800
 selected:       True
 venue:          "NeurIPS 2025"
-venue_type:     "Poster"
+venue_type:     "Spotlight"
 acceptance_rate: "24.5%"
 # pub_pre:        "Submitted to "
 # pub_post:       'Under Review'
