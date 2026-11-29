@@ -2,7 +2,9 @@
 title:          "On Path to Multimodal Generalist: Levels and Benchmarks"
 date:           2025-05-01 00:01:00 +0800
 selected:       True
-pub: "<strong><span style='color:red'>ICML 2025(Oral)</span></strong> <span style='color:blue'>(Acceptance Rate: 26.9%)</span>"
+venue:          "ICML 2025"
+venue_type:     "Oral"
+acceptance_rate: "26.9%"
 # pub_pre:        "Submitted to "
 # pub_post:       'Under Review'
 # pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Oral</span>'

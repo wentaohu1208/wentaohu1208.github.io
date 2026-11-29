@@ -2,7 +2,9 @@
 title:          "WorldEdit: Towards Open-World Image Editing with a Knowledge-Informed Benchmark"
 date:           2025-09-18 00:01:00 +0800
 selected:       True
-pub:            "<strong><span style='color:red'>ICLR 2026(Poster)</span></strong> <span style='color:blue'>(Acceptance Rate: 27.4%)</span>"
+venue:          "ICLR 2026"
+venue_type:     "Poster"
+acceptance_rate: "27.4%"
 # pub_pre:        "Submitted to "
 # pub_post:       'Under Review'
 # pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Spotlight</span>'

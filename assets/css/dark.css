@@ -1,0 +1,165 @@
+@charset "utf-8";
+/* Night theme. <html data-theme="dark"> is set before first paint by the
+   inline script in _layouts/default.html and switched by theme-toggle.js.
+   Bootstrap 4 has no dark mode, so its light utility classes are re-pointed
+   here; the motion layer follows through the --accent* variables. */
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+    --accent: #4dabf7;
+    --accent-rgb: 77, 171, 247;
+    --accent-strong: #1c7ed6;
+    --accent-text: #4dabf7;
+    --accent-2: #3bc9db;
+    --dk-bg: #0f1216;
+    --dk-surface: #171b21;
+    --dk-surface-2: #1f242c;
+    --dk-border: rgba(255, 255, 255, .09);
+    --dk-text: #dee2e6;
+    --dk-heading: #f1f3f5;
+    --dk-muted: #98a2ad;
+    --dk-link-hover: #8cc8ff;
+    --dk-red: #ff8a7a;
+}
+
+/* -- Surfaces and text ------------------------------------------------------- */
+[data-theme="dark"] body,
+[data-theme="dark"] .bg-light { background-color: var(--dk-bg) !important; }
+[data-theme="dark"] body { color: var(--dk-text); }
+[data-theme="dark"] .bg-white,
+[data-theme="dark"] .card,
+[data-theme="dark"] .modal-content { background-color: var(--dk-surface) !important; }
+[data-theme="dark"] .shadow-sm {
+    box-shadow: 0 0 0 1px var(--dk-border), 0 .3rem 1rem rgba(0, 0, 0, .35) !important;
+}
+[data-theme="dark"] h1, [data-theme="dark"] h2, [data-theme="dark"] h3,
+[data-theme="dark"] h4, [data-theme="dark"] h5, [data-theme="dark"] h6,
+[data-theme="dark"] .h1 { color: var(--dk-heading); }
+[data-theme="dark"] .text-muted { color: var(--dk-muted) !important; }
+[data-theme="dark"] .text-body { color: var(--dk-text) !important; }
+[data-theme="dark"] hr { border-top-color: var(--dk-border); }
+[data-theme="dark"] .border-top,
+[data-theme="dark"] .border-bottom { border-color: var(--dk-border) !important; }
+
+/* Links: :where() keeps these as weak as Bootstrap's own a / a:hover rules,
+   so component styles (pills, titles) still win. */
+:where([data-theme="dark"]) a { color: var(--accent); }
+:where([data-theme="dark"]) a:hover { color: var(--dk-link-hover); }
+[data-theme="dark"] .publication-title-link { color: inherit; }
+[data-theme="dark"] .publication-title-link:hover,
+[data-theme="dark"] .publication-title-link:focus { color: var(--dk-link-hover); }
+
+/* -- Navbar ---------------------------------------------------------------------- */
+[data-theme="dark"] .navbar-light .navbar-brand,
+[data-theme="dark"] .navbar-light .navbar-brand:hover { color: var(--dk-heading); }
+[data-theme="dark"] .navbar-light .navbar-nav .nav-link { color: var(--dk-muted); }
+[data-theme="dark"] .navbar-light .navbar-nav .active > .nav-link,
+[data-theme="dark"] .navbar-light .navbar-nav .nav-link:hover { color: var(--dk-heading); }
+[data-theme="dark"] .navbar-light .navbar-toggler { color: var(--dk-text); border-color: var(--dk-border); }
+[data-theme="dark"] .site-navbar {
+    background-color: rgba(15, 18, 22, .8);
+    box-shadow: 0 1px 0 var(--dk-border), 0 .3rem 1rem rgba(0, 0, 0, .35);
+}
+[data-theme="dark"] .site-navbar.is-top { background-color: rgba(15, 18, 22, 0); box-shadow: none; }
+
+/* -- Profile ----------------------------------------------------------------------- */
+[data-theme="dark"] .img-thumbnail { background-color: var(--dk-surface-2); border-color: var(--dk-border); }
+[data-theme="dark"] .profile-avatar-ring img { border-color: var(--dk-surface); }
+/* The research keywords carry an inline red from _data/profile.yml. */
+[data-theme="dark"] .text-profile-bio strong {
+    color: var(--dk-red) !important;
+    background-image: linear-gradient(transparent 62%, rgba(255, 138, 122, .2) 62%);
+}
+@media (hover: hover) and (pointer: fine) {
+    [data-theme="dark"] .spotlight {
+        background-image: radial-gradient(460px circle at var(--mx, 50%) var(--my, 0%),
+                                          rgba(var(--accent-rgb), calc(.07 * var(--spot))), transparent 70%);
+    }
+}
+
+/* -- Education / experience: logos sit on white tiles --------------------------- */
+[data-theme="dark"] .exp-logo {
+    padding: 2px;
+    border-radius: 6px;
+    background-color: #fff;
+}
+
+/* -- Publications ------------------------------------------------------------------ */
+[data-theme="dark"] .pub-cover img { filter: brightness(.92); }
+[data-theme="dark"] .pub-authors span[style*="red"] { color: var(--dk-red) !important; }
+[data-theme="dark"] .pub-badge--venue {
+    color: var(--dk-red);
+    background-color: rgba(255, 107, 91, .12);
+    border-color: rgba(255, 107, 91, .35);
+}
+[data-theme="dark"] .pub-badge--type {
+    color: #f5c451;
+    background-color: rgba(245, 196, 81, .12);
+    border-color: rgba(245, 196, 81, .32);
+}
+[data-theme="dark"] .pub-badge--rate {
+    color: #74b9ff;
+    background-color: rgba(116, 185, 255, .12);
+    border-color: rgba(116, 185, 255, .32);
+}
+[data-theme="dark"] .nav-pills .nav-link.active { color: #fff; background-color: var(--accent-strong); }
+
+/* Showcase cards can carry an inline translucent white overlay. */
+[data-theme="dark"] .card-img-overlay {
+    color: var(--dk-text);
+    background: rgba(23, 27, 33, .85) !important;
+}
+
+/* -- Floating controls ------------------------------------------------------------- */
+[data-theme="dark"] .back-to-top {
+    background-color: rgba(31, 36, 44, .92);
+    box-shadow: 0 6px 20px -4px rgba(0, 0, 0, .6);
+}
+
+/* -- Theme toggle (navbar) ----------------------------------------------------------- */
+.theme-toggle {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    border: 1px solid rgba(0, 0, 0, .1);
+    border-radius: 50%;
+    color: #495057;
+    background-color: transparent;
+    overflow: hidden;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    transition: color .2s, background-color .2s, border-color .2s, transform .3s var(--ease-spring);
+}
+.theme-toggle i {
+    position: absolute;
+    font-size: 1rem;
+    transition: transform .55s var(--ease-spring), opacity .3s ease;
+}
+.theme-toggle .icon-sun { color: #fcc419; opacity: 0; transform: rotate(-120deg) scale(.4); }
+[data-theme="dark"] .theme-toggle { color: var(--dk-text); border-color: rgba(255, 255, 255, .14); }
+[data-theme="dark"] .theme-toggle .icon-sun { opacity: 1; transform: none; }
+[data-theme="dark"] .theme-toggle .icon-moon { opacity: 0; transform: rotate(120deg) scale(.4); }
+.theme-toggle:focus { outline: none; }
+.theme-toggle:focus-visible { box-shadow: 0 0 0 3px rgba(var(--accent-rgb), .35); }
+@media (hover: hover) {
+    .theme-toggle:hover {
+        color: var(--accent);
+        background-color: rgba(var(--accent-rgb), .08);
+        border-color: rgba(var(--accent-rgb), .35);
+    }
+}
+.theme-toggle:active { transform: scale(.9); }
+
+/* -- Switching animation -------------------------------------------------------------- */
+/* theme-toggle.js grows the new theme as a circle from the button with View
+   Transitions, so the default cross-fade of the snapshots is switched off.
+   Browsers without View Transitions switch instantly. */
+::view-transition-old(root),
+::view-transition-new(root) {
+    animation: none;
+    mix-blend-mode: normal;
+}

@@ -1,4 +1,18 @@
 @charset "utf-8";
+/* Chinese part of the name in Kai (regular script): a three-glyph subset of
+   LXGW WenKai TC, see assets/fonts/README.md. unicode-range keeps the Latin
+   part in Lato; local Kai faces are the fallback if the file cannot load. */
+@font-face {
+    font-family: "Name Kai";
+    src: url("../fonts/name-kai.woff2") format("woff2");
+    font-display: swap;
+    unicode-range: U+80E1, U+6587, U+97EC;
+}
+
+.profile-name {
+    font-family: "Name Kai", "Lato", "KaiTi", "STKaiti", "Kaiti SC", "BiauKai", serif;
+}
+
 body {
     font-family: "Lato", sans-serif;
     font-weight: 400;
@@ -78,5 +92,43 @@ div.lazy {
 
 .email-text {
     font-family: Courier, monospace;
+}
+
+/* Publication venue pills: venue (red), track such as Main / Oral / Poster
+   (light yellow), acceptance rate (light blue). */
+.pub-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .35rem .4rem;
+}
+
+.pub-badge {
+    display: inline-block;
+    padding: .05rem .6rem;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    font-size: .78rem;
+    line-height: 1.55;
+    white-space: nowrap;
+}
+
+.pub-badge--venue {
+    color: #c0392b;
+    font-weight: 700;
+    background-color: rgba(192, 57, 43, .08);
+    border-color: rgba(192, 57, 43, .28);
+}
+
+.pub-badge--type {
+    color: #856404;
+    background-color: #fff3cd;
+    border-color: #ffe8a1;
+}
+
+.pub-badge--rate {
+    color: #0062cc;
+    background-color: rgba(0, 123, 255, .07);
+    border-color: rgba(0, 123, 255, .22);
 }
 
