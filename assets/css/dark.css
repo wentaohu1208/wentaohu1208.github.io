@@ -87,6 +87,7 @@ html[data-theme="dark"] {
 /* -- Publications ------------------------------------------------------------------ */
 [data-theme="dark"] .pub-cover img { filter: brightness(.92); }
 [data-theme="dark"] .pub-authors span[style*="red"] { color: var(--dk-red) !important; }
+[data-theme="dark"] .pub-authors strong { color: #74c0fc; }
 [data-theme="dark"] .pub-badge--venue {
     color: var(--dk-red);
     background-color: rgba(255, 107, 91, .12);

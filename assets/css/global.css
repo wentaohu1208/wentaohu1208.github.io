@@ -132,6 +132,11 @@ div.lazy {
     border-color: rgba(0, 123, 255, .22);
 }
 
+/* The site owner's name, bolded in each paper's author list, in light blue. */
+.pub-authors strong {
+    color: #228be6;
+}
+
 /* Rate of the track itself, e.g. "Oral Rate" (light purple). */
 .pub-badge--type-rate {
     color: #6f42c1;
