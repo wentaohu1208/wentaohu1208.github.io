@@ -25,7 +25,7 @@ authors:
   - Sucheng Ren
   - Alan Yuille
 links:
- arXiv: https://openreview.net/forum?id=ErPfOExrrr&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2026%2FConference%2FAuthors%23your-submissions)
+ Paper: https://openreview.net/forum?id=ErPfOExrrr
  # Unsplash: https://unsplash.com/photos/sliced-in-half-pineapple--_PLJZmHZzk
 ---
 

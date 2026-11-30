@@ -18,13 +18,13 @@ authors:
   - <strong>Wentao Hu*</strong>
   - Liyu Jia
   - Kaihang Pan
-  - Zhang Majun
+  - Majun Zhang
   - Zhou Zhao
   - Fei Wu
   - Jingyuan Chen
   - Hanwang Zhang
 links:
- arXiv: https://neurips.cc/virtual/2025/poster/116284
+ Paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/e99ed1162e984a5f08cb57ecde2d2231-Abstract-Conference.html
  # Unsplash: https://unsplash.com/photos/sliced-in-half-pineapple--_PLJZmHZzk
 ---
 

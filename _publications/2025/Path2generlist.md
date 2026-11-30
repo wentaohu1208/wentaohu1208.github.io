@@ -1,5 +1,5 @@
 ---
-title:          "On Path to Multimodal Generalist: Levels and Benchmarks"
+title:          "On Path to Multimodal Generalist: General-Level and General-Bench"
 date:           2025-05-01 00:01:00 +0800
 selected:       True
 venue:          "ICML 2025"
@@ -45,11 +45,12 @@ authors:
 - Meng Luo  
 - Jiebo Luo  
 - Tat-Seng Chua  
-- Hanwang Zhang  
-- Shuicheng Yan
+- Shuicheng Yan  
+- Hanwang Zhang
 
 
 links:
+  Paper: https://proceedings.mlr.press/v267/fei25a.html
   arXiv: https://arxiv.org/abs/2505.04620
   Project Page: https://generalist.top/
   # Leaderboard: https://generalist.top/leaderboard
