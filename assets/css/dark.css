@@ -102,6 +102,11 @@ html[data-theme="dark"] {
     background-color: rgba(116, 185, 255, .12);
     border-color: rgba(116, 185, 255, .32);
 }
+[data-theme="dark"] .pub-badge--type-rate {
+    color: #c3a6ff;
+    background-color: rgba(177, 151, 252, .12);
+    border-color: rgba(177, 151, 252, .34);
+}
 [data-theme="dark"] .nav-pills .nav-link.active { color: #fff; background-color: var(--accent-strong); }
 
 /* Showcase cards can carry an inline translucent white overlay. */

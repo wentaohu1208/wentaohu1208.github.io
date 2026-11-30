@@ -132,3 +132,10 @@ div.lazy {
     border-color: rgba(0, 123, 255, .22);
 }
 
+/* Rate of the track itself, e.g. "Oral Rate" (light purple). */
+.pub-badge--type-rate {
+    color: #6f42c1;
+    background-color: rgba(111, 66, 193, .08);
+    border-color: rgba(111, 66, 193, .25);
+}
+

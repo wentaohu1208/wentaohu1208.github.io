@@ -44,7 +44,7 @@
 venue:           "EMNLP 2026"   # 红色：会议/期刊 + 年份（有它才渲染标签）
 venue_type:      "Main"         # 浅黄：Main / Findings / Oral / Spotlight / Poster 等，可省略
 acceptance_rate: "15.4%"        # 浅蓝：整体接受率，可省略
-venue_type_rate: "1.0%"         # 浅蓝：该类型的比例，显示为 "<venue_type> Rate: …"（如 Oral Rate），可省略
+venue_type_rate: "1.0%"         # 浅紫：该类型的比例，显示为 "<venue_type> Rate: …"（如 Oral Rate），可省略
 ```
 
 比例用官方数字计算（如 ICML 2025 Oral：120 / 12,107 ≈ 1.0%）。
