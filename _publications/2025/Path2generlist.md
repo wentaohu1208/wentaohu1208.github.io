@@ -5,6 +5,7 @@ selected:       True
 venue:          "ICML 2025"
 venue_type:     "Oral"
 acceptance_rate: "26.9%"
+venue_type_rate: "1.0%"
 # pub_pre:        "Submitted to "
 # pub_post:       'Under Review'
 # pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Oral</span>'

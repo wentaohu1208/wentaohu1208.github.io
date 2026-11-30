@@ -38,13 +38,16 @@
 
 ### 论文条目的会议信息
 
-`_publications/` 中的论文用三个字段描述发表信息，页面上渲染成三个圆角标签：
+`_publications/` 中的论文用以下字段描述发表信息，页面上渲染成圆角标签：
 
 ```yaml
 venue:           "EMNLP 2026"   # 红色：会议/期刊 + 年份（有它才渲染标签）
-venue_type:      "Main"         # 浅黄：Main / Findings / Oral / Poster 等，可省略
-acceptance_rate: "15.4%"        # 浅蓝：接受率，可省略
+venue_type:      "Main"         # 浅黄：Main / Findings / Oral / Spotlight / Poster 等，可省略
+acceptance_rate: "15.4%"        # 浅蓝：整体接受率，可省略
+venue_type_rate: "1.0%"         # 浅蓝：该类型的比例，显示为 "<venue_type> Rate: …"（如 Oral Rate），可省略
 ```
+
+比例用官方数字计算（如 ICML 2025 Oral：120 / 12,107 ≈ 1.0%）。
 
 没有 `venue` 的条目仍按旧字段 `pub`（可含 HTML）及 `pub_pre` / `pub_post` / `pub_date` / `pub_last` 显示。
 

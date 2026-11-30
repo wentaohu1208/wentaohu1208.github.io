@@ -53,6 +53,9 @@ phones it stacks above the text as a banner.
             {%- if item.acceptance_rate %}
             <span class="pub-badge pub-badge--rate">Acceptance Rate: {{ item.acceptance_rate }}</span>
             {%- endif %}
+            {%- if item.venue_type_rate %}
+            <span class="pub-badge pub-badge--rate">{{ item.venue_type }} Rate: {{ item.venue_type_rate }}</span>
+            {%- endif %}
         </p>
         {%- else %}
         <p class="mt-0 mb-0 small">{{item.pub_pre}}<i>{{ item.pub }}</i>{{ item.pub_post }} {{ item.pub_date }} {{ item.pub_last }}</p>

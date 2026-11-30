@@ -215,6 +215,7 @@ html { scroll-behavior: smooth; }
 }
 .pub-badge:nth-child(2) { --badge-i: 1; }
 .pub-badge:nth-child(3) { --badge-i: 2; }
+.pub-badge:nth-child(4) { --badge-i: 3; }
 .js:not(.motion-fallback) .pub-item[data-reveal]:not(.is-visible) .pub-badge {
     opacity: 0;
     transform: translateY(6px) scale(.85);
